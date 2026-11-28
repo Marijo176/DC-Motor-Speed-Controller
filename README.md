@@ -1,4 +1,8 @@
 # DC Motor Speed Controller
+<p align="center">
+  <img src="images/pcb-3d-top.png" height="250">
+  <img src="images/pcb-3d-bottom.png" height="250">
+</p>
 
 ## Overview
 
@@ -22,3 +26,15 @@ Custom analog PWM-based DC motor speed controller designed in KiCad for adjustab
 | Input voltage | 5–12 V (design target) |
 | Operating voltage | 5–12 V (design target) |
 | Design software | KiCad |
+
+## PCB Layout
+
+<p align="center">
+  <img src="images/pcb-layout.png" width="80%">
+</p>
+
+## Schematic
+
+<p align="center">
+  <img src="images/schematic.png" width="100%">
+</p>
